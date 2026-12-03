@@ -1,0 +1,2 @@
+case 1: max |FFT - direct| = 1.2e-12 dB, FFT time 0.0118 s, direct time 0.539 s
+case 2: max |FFT - direct| = 1.5e-12 dB, FFT time 0.0071 s, direct time 0.530 s
